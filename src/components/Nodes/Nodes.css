@@ -1,0 +1,79 @@
+/* ============================================
+   Custom node styles for the workflow canvas
+   ============================================ */
+
+.wf-node {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 16px;
+  min-width: 180px;
+  max-width: 240px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  font-family: inherit;
+}
+
+.wf-node:hover {
+  border-color: var(--border-active);
+}
+
+.wf-node--selected {
+  box-shadow: 0 0 0 2px var(--accent);
+  border-color: var(--accent) !important;
+}
+
+.wf-node__icon {
+  font-size: 18px;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.wf-node__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.wf-node__label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.wf-node__title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wf-node__meta {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* Handle styling */
+.wf-handle {
+  width: 10px !important;
+  height: 10px !important;
+  background: var(--accent) !important;
+  border: 2px solid var(--bg-primary) !important;
+  border-radius: 50%;
+}
+
+.wf-handle:hover {
+  background: var(--accent-hover) !important;
+  transform: scale(1.3);
+}
